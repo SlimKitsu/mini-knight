@@ -1,2 +1,1 @@
-# mini-knight
-ia game test
+Jogo feito com IA com intuito de test
